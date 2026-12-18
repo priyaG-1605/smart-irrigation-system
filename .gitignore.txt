@@ -1,0 +1,16 @@
+
+# Private credentials
+secrets.h
+
+# Arduino build files
+build/
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
